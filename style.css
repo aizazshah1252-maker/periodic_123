@@ -1,0 +1,44 @@
+
+
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 30px auto;
+    text-align: center;
+}
+
+td {
+    width: 60px;
+    height: 60px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+td:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+}
+
+.pink { background-color: #f08a8a; }         
+.light-orange { background-color: #f2b877; }  
+.blue { background-color: #8398f5; }          
+.green { background-color: #8bd28a; }        
+.purple { background-color: #b693eb; }        
+.orange { background-color: #f2a85e; }       
+
+table td[colspan] {
+    background: none;
+    border: none;
+}
